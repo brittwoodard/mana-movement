@@ -949,6 +949,12 @@ video {
 .top-\[6rem\] {
   top: 6rem;
 }
+.bottom-\[8\%\] {
+  bottom: 8%;
+}
+.left-\[8\%\] {
+  left: 8%;
+}
 .z-10 {
   z-index: 10;
 }
@@ -1084,6 +1090,9 @@ video {
 }
 .mt-auto {
   margin-top: auto;
+}
+.\!mt-0 {
+  margin-top: 0px !important;
 }
 .block {
   display: block;
@@ -1577,6 +1586,18 @@ video {
   padding-top: 2rem;
   padding-bottom: 2rem;
 }
+.\!px-3 {
+  padding-left: 0.75rem !important;
+  padding-right: 0.75rem !important;
+}
+.\!py-1 {
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important;
+}
+.\!py-1\.5 {
+  padding-top: 0.375rem !important;
+  padding-bottom: 0.375rem !important;
+}
 .pb-12 {
   padding-bottom: 3rem;
 }
@@ -1668,6 +1689,10 @@ video {
 .text-xs {
   font-size: 0.75rem;
   line-height: 1rem;
+}
+.\!text-sm {
+  font-size: 0.875rem !important;
+  line-height: 1.25rem !important;
 }
 .font-bold {
   font-weight: 700;
@@ -1930,6 +1955,9 @@ video {
   .md\:top-\[11rem\] {
     top: 11rem;
   }
+  .md\:bottom-\[10\%\] {
+    bottom: 10%;
+  }
   .md\:order-last {
     order: 9999;
   }
@@ -2092,6 +2120,14 @@ video {
     padding-top: 2rem;
     padding-bottom: 2rem;
   }
+  .md\:\!px-4 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  .md\:\!py-2 {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+  }
   .md\:pb-0 {
     padding-bottom: 0px;
   }
@@ -2100,6 +2136,10 @@ video {
   }
   .md\:text-right {
     text-align: right;
+  }
+  .md\:\!text-base {
+    font-size: 1rem !important;
+    line-height: 1.5rem !important;
   }
 }
 
@@ -2285,5 +2325,8 @@ video {
   .lg\:text-7xl {
     font-size: 4.5rem;
     line-height: 1;
+  }
+  .lg\:\!text-\[1\.2rem\] {
+    font-size: 1.2rem !important;
   }
 }
